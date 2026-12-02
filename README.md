@@ -1,11 +1,11 @@
-# next-strict-csp
+# Strict CSP starter for Next.js
+
+Start a Next.js 16 app with a per-request nonce and test its Content Security Policy across Chromium, Firefox and WebKit.
+
+[Included headers](#what-you-get) · [Browser tests](#tests-that-prove-it) · [Third-party services](#adding-a-third-party-service)
 
 [![CI](https://github.com/bahriy-dev/nextjs-strict-csp-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/bahriy-dev/nextjs-strict-csp-starter/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Next.js 16](https://img.shields.io/badge/Next.js-16-black)
-
-**Next.js 16 starter with a nonce-based strict Content Security Policy and security headers, plus Playwright tests
-that keep them working in Chromium, Firefox and WebKit.**
 
 Click **Use this template** to start a project from it.
 
